@@ -1,0 +1,147 @@
+// Mock data for landscape gallery
+export const mockLandscapes = [
+  {
+    id: 1,
+    title: "Vale do Yosemite",
+    description: "Uma vista deslumbrante do famoso vale do Yosemite com suas formações rochosas icônicas e neblina matinal.",
+    location: "Califórnia, EUA",
+    category: "vales",
+    imageUrl: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwxfHxuYXR1cmUlMjBsYW5kc2NhcGVzfGVufDB8fHx8MTc1NzQ0ODkzM3ww&ixlib=rb-4.1.0&q=85",
+    author: "Nature Explorer",
+    uploadDate: "2024-01-15",
+    likes: 142,
+    isUserUploaded: false
+  },
+  {
+    id: 2,
+    title: "Lago Glacial nas Montanhas",
+    description: "Um lago cristalino cercado por majestosas montanhas cobertas de neve, refletindo o céu azul.",
+    location: "Patagônia, Argentina",
+    category: "lagos",
+    imageUrl: "https://images.unsplash.com/photo-1614482324605-453351684189?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwyfHxuYXR1cmUlMjBsYW5kc2NhcGVzfGVufDB8fHx8MTc1NzQ0ODkzM3ww&ixlib=rb-4.1.0&q=85",
+    author: "Mountain Lover",
+    uploadDate: "2024-01-20",
+    likes: 89,
+    isUserUploaded: false
+  },
+  {
+    id: 3,
+    title: "Reflexos na Floresta",
+    description: "Uma vista serena de um lago rodeado por floresta densa, criando reflexos perfeitos na água calma.",
+    location: "Canadá",
+    category: "florestas",
+    imageUrl: "https://images.unsplash.com/photo-1638990593964-116c3b71b6c2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHw0fHxuYXR1cmUlMjBsYW5kc2NhcGVzfGVufDB8fHx8MTc1NzQ0ODkzM3ww&ixlib=rb-4.1.0&q=85",
+    author: "Forest Walker",
+    uploadDate: "2024-01-25",
+    likes: 67,
+    isUserUploaded: false
+  },
+  {
+    id: 4,
+    title: "Vale Verde das Montanhas",
+    description: "Um vale exuberante com rio serpenteante entre colinas verdes e montanhas ao fundo.",
+    location: "Escócia",
+    category: "montanhas",
+    imageUrl: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwxfHxtb3VudGFpbnN8ZW58MHx8fHwxNzU3Mzg0MTQ4fDA&ixlib=rb-4.1.0&q=85",
+    author: "Highland Explorer",
+    uploadDate: "2024-02-01",
+    likes: 95,
+    isUserUploaded: false
+  },
+  {
+    id: 5,
+    title: "Montanhas Nebulosas",
+    description: "Vista aérea de montanhas cobertas por névoa matinal, criando camadas de silhuetas etéreas.",
+    location: "Alpes Suíços",
+    category: "montanhas",
+    imageUrl: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwyfHxtb3VudGFpbnN8ZW58MHx8fHwxNzU3Mzg0MTQ4fDA&ixlib=rb-4.1.0&q=85",
+    author: "Alpine Photographer",
+    uploadDate: "2024-02-05",
+    likes: 78,
+    isUserUploaded: false
+  },
+  {
+    id: 6,
+    title: "Picos Nevados",
+    description: "Majestosas montanhas cobertas de neve com céu azul cristalino, mostrando a grandeza da natureza.",
+    location: "Himalaias, Nepal",
+    category: "montanhas",
+    imageUrl: "https://images.unsplash.com/photo-1494806812796-244fe51b774d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwzfHxtb3VudGFpbnN8ZW58MHx8fHwxNzU3Mzg0MTQ4fDA&ixlib=rb-4.1.0&q=85",
+    author: "Peak Climber",
+    uploadDate: "2024-02-10",
+    likes: 156,
+    isUserUploaded: false
+  },
+  {
+    id: 7,
+    title: "Árvores na Neblina",
+    description: "Floresta enevoada com árvores emergindo da névoa matinal, criando uma atmosfera mística.",
+    location: "Floresta Negra, Alemanha",
+    category: "florestas",
+    imageUrl: "https://images.unsplash.com/photo-1566679056462-2075774c8c07?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHw0fHxtb3VudGFpbnN8ZW58MHx8fHwxNzU3Mzg0MTQ4fDA&ixlib=rb-4.1.0&q=85",
+    author: "Mist Hunter",
+    uploadDate: "2024-02-15",
+    likes: 101,
+    isUserUploaded: false
+  },
+  {
+    id: 8,
+    title: "Montanha Envoluta em Névoa",
+    description: "Uma montanha majestosa parcialmente coberta por nuvens, com floresta na base.",
+    location: "Montanhas Rochosas, Colorado",
+    category: "montanhas",
+    imageUrl: "https://images.pexels.com/photos/9754/mountains-clouds-forest-fog.jpg",
+    author: "Cloud Chaser",
+    uploadDate: "2024-02-20",
+    likes: 83,
+    isUserUploaded: false
+  },
+  {
+    id: 9,
+    title: "Floresta Mística",
+    description: "Paisagem montanhosa coberta por densa floresta com névoa criando uma atmosfera encantada.",
+    location: "Floresta Amazônica, Brasil",
+    category: "florestas",
+    imageUrl: "https://images.unsplash.com/photo-1556648011-e01aca870a81?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwxfHxmb3Jlc3RzfGVufDB8fHx8MTc1NzQ0ODk0OHww&ixlib=rb-4.1.0&q=85",
+    author: "Amazon Explorer",
+    uploadDate: "2024-02-25",
+    likes: 127,
+    isUserUploaded: false
+  },
+  {
+    id: 10,
+    title: "Nascer do Sol na Floresta",
+    description: "Primeiros raios de sol atravessando as árvores de uma floresta densa, criando um espetáculo de luz e sombra.",
+    location: "Floresta de Redwood, Califórnia",
+    category: "florestas",
+    imageUrl: "https://images.unsplash.com/photo-1605810257524-b66f77c5066d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwyfHxmb3Jlc3RzfGVufDB8fHx8MTc1NzQ0ODk0OHww&ixlib=rb-4.1.0&q=85",
+    author: "Sunrise Seeker",
+    uploadDate: "2024-03-01",
+    likes: 92,
+    isUserUploaded: false
+  },
+  {
+    id: 11,
+    title: "Riacho Cristalino",
+    description: "Um riacho de águas cristalinas serpenteando através de uma floresta exuberante com pedras cobertas de musgo.",
+    location: "Costa Rica",
+    category: "florestas",
+    imageUrl: "https://images.unsplash.com/photo-1532411228898-eb6c394c0bdf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwzfHxmb3Jlc3RzfGVufDB8fHx8MTc1NzQ0ODk0OHww&ixlib=rb-4.1.0&q=85",
+    author: "Stream Walker",
+    uploadDate: "2024-03-05",
+    likes: 74,
+    isUserUploaded: false
+  },
+  {
+    id: 12,
+    title: "Paisagem Natural Diversa",
+    description: "Uma paisagem que combina elementos de diferentes biomas, mostrando a diversidade da natureza.",
+    location: "Nova Zelândia",
+    category: "vales",
+    imageUrl: "https://images.pexels.com/photos/33839051/pexels-photo-33839051.jpeg",
+    author: "Nature Collector",
+    uploadDate: "2024-03-10",
+    likes: 118,
+    isUserUploaded: false
+  }
+];
